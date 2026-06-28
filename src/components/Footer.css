@@ -1,0 +1,16 @@
+.footer {
+  padding: 40px 0;
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--color-text-light);
+  border-top: 1px solid rgba(0,0,0,0.06);
+}
+
+.footer strong {
+  color: var(--color-primary);
+}
+
+.footer-small {
+  margin-top: 8px;
+  font-size: 0.78rem;
+}
